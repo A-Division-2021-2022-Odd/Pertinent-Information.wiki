@@ -64,7 +64,7 @@ A printed circuit board, or PCB, is used to mechanically support and electricall
 ### Robotic chassis:
 A chassis of a robot will carry the DC motors, batteries, electronics, mounting supports, and more.
 ### Battery
-Battery is an important block why because all the components require power supply to operate.
+Battery is an important block because all the components require power supply to operate.
 
 # Link
 https://www.ijresm.com/Vol.3_2020/Vol3_Iss5_May20/IJRESM_V3_I5_19.pdf
