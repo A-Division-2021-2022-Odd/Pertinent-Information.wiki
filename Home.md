@@ -38,6 +38,7 @@ Fig 2.Robot model
 * Motor driver 
 * PCB
 * Robotic Chassis
+* Battery
 
 # Mechanism
 
@@ -62,6 +63,8 @@ The function of motor drivers is to take a low-current control signal and then t
 A printed circuit board, or PCB, is used to mechanically support and electrically connect electronic components using conductive pathways, tracks or signal traces etched from copper sheets laminated onto a non-conductive substrate.
 ### Robotic chassis:
 A chassis of a robot will carry the DC motors, batteries, electronics, mounting supports, and more.
+### Battery
+Battery is an important block why because all the components require power supply to operate.
 
 # Link
 https://www.ijresm.com/Vol.3_2020/Vol3_Iss5_May20/IJRESM_V3_I5_19.pdf
